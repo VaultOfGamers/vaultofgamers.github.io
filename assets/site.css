@@ -60,6 +60,8 @@ h2 { font: 400 clamp(28px, 4vw, 40px)/1.15 'Russo One'; margin: 0 0 10px; }
 .game .shots img { border-radius: 14px; aspect-ratio: 16 / 9; object-fit: cover; width: 100%; }
 .game .shots img:first-child { grid-column: 1 / -1; }
 .glogo { font-family: 'Russo One'; line-height: 0.9; }
+.glogo.sheep span:first-child { color: #fff8ec; text-shadow: 0 3px 0 #8e2453, 0 0 28px rgba(242, 194, 48, 0.45); }
+.glogo.sheep span:last-child { background: linear-gradient(180deg, #ffe38a, #f2c230); -webkit-background-clip: text; background-clip: text; }
 .glogo span:first-child { display: block; font-size: 52px; color: #fff; text-shadow: 0 3px 0 #0b3a52, 0 0 28px rgba(46, 197, 214, 0.5); }
 .glogo span:last-child { display: block; font-size: 28px; letter-spacing: 0.18em; margin-top: 4px; background: linear-gradient(180deg, #fff3a8, #ffb21e); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .game ul { padding: 0; list-style: none; margin: 16px 0 0; display: grid; gap: 8px; }
