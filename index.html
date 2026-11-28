@@ -46,11 +46,16 @@
         <h2>Les jeux</h2>
         <p class="lede">Chaque jeu se lance depuis le launcher, en un clic, et se met à jour tout seul.</p>
         <div class="trailer">
-          <video src="assets/video/tsunami_trailer.mp4" poster="assets/img/tsunami_trailer.jpg" controls playsinline preload="metadata" aria-label="Trailer de Tsunami Escape"></video>
+          <video src="assets/video/tsunami_trailer.mp4" poster="assets/img/tsunami_trailer.jpg" controls playsinline muted preload="metadata" data-hover aria-label="Trailer de Tsunami Escape"></video>
+          <span class="trailer-hint">▶ Passe la souris : la vidéo démarre · le son se règle en bas à droite</span>
         </div>
         <article class="game">
           <div class="shots">
-            <img src="assets/img/tsunami_cover.jpg" alt="Tsunami Escape : l'île vue du ciel" loading="lazy" />
+            <div class="shot-vid" data-hover-box>
+              <img src="assets/img/tsunami_cover.jpg" alt="Tsunami Escape : l'île vue du ciel" loading="lazy" />
+              <video src="assets/video/tsunami_preview.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              <span>▶ APERÇU</span>
+            </div>
             <img src="assets/img/tsunami_1.jpg" alt="La vague approche" loading="lazy" />
             <img src="assets/img/tsunami_3.jpg" alt="Le chien gardien au coucher du soleil" loading="lazy" />
           </div>
@@ -146,5 +151,27 @@
       <div><a href="cgv.html">Conditions de vente</a><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a></div>
     </div>
   </footer>
+  <script>
+    // Videos start by themselves when the mouse is over them (muted), and pause when it leaves.
+    // On touch screens the trailer keeps its normal play button.
+    (function () {
+      var trailer = document.querySelector('video[data-hover]');
+      var userPlay = false;
+      if (trailer) {
+        trailer.addEventListener('play', function () { if (!trailer.dataset.auto) userPlay = true; });
+        trailer.parentElement.addEventListener('mouseenter', function () {
+          if (!trailer.paused) return;
+          trailer.dataset.auto = '1';
+          trailer.play().catch(function () {}).then(function () { delete trailer.dataset.auto; });
+        });
+        trailer.parentElement.addEventListener('mouseleave', function () { if (!userPlay && trailer.muted) trailer.pause(); });
+      }
+      document.querySelectorAll('[data-hover-box]').forEach(function (box) {
+        var v = box.querySelector('video');
+        box.addEventListener('mouseenter', function () { v.currentTime = 0; v.play().then(function () { box.classList.add('on'); }).catch(function () {}); });
+        box.addEventListener('mouseleave', function () { box.classList.remove('on'); setTimeout(function () { if (!box.classList.contains('on')) v.pause(); }, 300); });
+      });
+    })();
+  </script>
 </body>
 </html>
