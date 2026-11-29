@@ -128,3 +128,5 @@ footer a { color: #c5cee0; margin-right: 16px; }
 
 .glogo.mega span:first-child { color: #ffd23a; text-shadow: 0 3px 0 #3a1a5a, 0 0 28px rgba(255, 178, 30, 0.5); }
 .glogo.mega span:last-child { background: linear-gradient(180deg, #ffffff, #ffd9f1); -webkit-background-clip: text; background-clip: text; }
+
+.moment { display: inline-block; margin-bottom: 14px; padding: 6px 14px; border-radius: 999px; background: linear-gradient(180deg, #ffe38a, #ffb21e); color: #2a1900; font-size: 12px; font-weight: 800; letter-spacing: 1.6px; }
