@@ -125,3 +125,6 @@ footer a { color: #c5cee0; margin-right: 16px; }
 
 /* mystery posters behind the upcoming projects */
 .soon div[style] { background-size: cover; background-position: center; background-color: #07090f; border-style: solid; border-color: var(--line); color: #d5dceb; aspect-ratio: 16 / 9; display: flex; flex-direction: column; justify-content: flex-end; padding: 16px; box-shadow: inset 0 -90px 60px -30px rgba(7, 9, 15, 0.9); text-shadow: 0 2px 8px #000; }
+
+.glogo.mega span:first-child { color: #ffd23a; text-shadow: 0 3px 0 #3a1a5a, 0 0 28px rgba(255, 178, 30, 0.5); }
+.glogo.mega span:last-child { background: linear-gradient(180deg, #ffffff, #ffd9f1); -webkit-background-clip: text; background-clip: text; }
