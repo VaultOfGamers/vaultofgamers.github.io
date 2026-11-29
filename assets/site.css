@@ -122,3 +122,6 @@ footer a { color: #c5cee0; margin-right: 16px; }
 
 .glogo.curse span:first-child { color: #ff5a6a; text-shadow: 0 3px 0 #3a0f5a, 0 0 28px rgba(155, 92, 255, 0.55); }
 .glogo.curse span:last-child { background: linear-gradient(180deg, #ffe38a, #ffb21e); -webkit-background-clip: text; background-clip: text; }
+
+/* mystery posters behind the upcoming projects */
+.soon div[style] { background-size: cover; background-position: center; background-color: #07090f; border-style: solid; border-color: var(--line); color: #d5dceb; aspect-ratio: 16 / 9; display: flex; flex-direction: column; justify-content: flex-end; padding: 16px; box-shadow: inset 0 -90px 60px -30px rgba(7, 9, 15, 0.9); text-shadow: 0 2px 8px #000; }
