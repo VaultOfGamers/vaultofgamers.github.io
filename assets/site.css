@@ -119,3 +119,6 @@ footer a { color: #c5cee0; margin-right: 16px; }
 .shot-vid.on video { opacity: 1; }
 .shot-vid span { position: absolute; right: 12px; top: 12px; padding: 4px 10px; border-radius: 999px; background: rgba(7, 9, 15, 0.6); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 1.4px; transition: opacity 0.3s; }
 .shot-vid.on span { opacity: 0; }
+
+.glogo.curse span:first-child { color: #ff5a6a; text-shadow: 0 3px 0 #3a0f5a, 0 0 28px rgba(155, 92, 255, 0.55); }
+.glogo.curse span:last-child { background: linear-gradient(180deg, #ffe38a, #ffb21e); -webkit-background-clip: text; background-clip: text; }
