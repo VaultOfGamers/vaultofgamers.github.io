@@ -68,6 +68,7 @@ h2 { font: 400 clamp(28px, 4vw, 40px)/1.15 'Russo One'; margin: 0 0 10px; }
 .game li { background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; font-size: 15px; }
 .soon { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 18px; }
 .soon div { border: 1px dashed rgba(246, 185, 59, 0.35); border-radius: 18px; padding: 22px; text-align: center; color: var(--mute); background: rgba(246, 185, 59, 0.04); }
+.soon div:only-child { grid-column: 1 / -1; } /* one single « coming soon » card: full width */
 .soon b { display: block; color: #fff; font: 400 20px 'Russo One'; margin-bottom: 4px; }
 
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
