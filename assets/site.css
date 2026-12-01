@@ -142,3 +142,21 @@ footer a { color: #c5cee0; margin-right: 16px; }
 @media (max-width: 760px) { .held-row { grid-template-columns: 1fr; } }
 /* four games on hold: two per row */
 .held-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+/* BRICK SMASH effects: 3D icon cards (Bonus blue / Malus red / Spécial gold), same as the launcher */
+.fx-block { margin-top: 40px; }
+.fx-block h3 { margin: 0 0 6px; font-size: 24px; }
+.fx-block > p { margin: 0 0 18px; color: #a9b6d3; }
+.fx-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+.fxc { --c: 79, 168, 255; position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 40px 14px 18px; border-radius: 18px;
+  background: radial-gradient(120% 80% at 50% 0%, rgba(var(--c), 0.16), transparent 60%), #0c1430; border: 1px solid rgba(var(--c), 0.3); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4); transition: transform 0.2s, box-shadow 0.2s; }
+.fxc.malus { --c: 255, 96, 110; }
+.fxc.special { --c: 246, 185, 59; }
+.fxc:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(0, 0, 0, 0.5), 0 0 22px rgba(var(--c), 0.22); }
+.fxc-tag { position: absolute; top: 12px; left: 12px; padding: 4px 11px; border-radius: 999px; font-size: 12px; font-weight: 800; color: #04151f; background: rgb(var(--c)); }
+.fxc.malus .fxc-tag { color: #fff; }
+.fxc img { width: 92px; height: 92px; object-fit: contain; filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.5)); animation: fxcFloat 4.2s ease-in-out infinite; animation-delay: calc(var(--i) * -0.37s); }
+@keyframes fxcFloat { 50% { transform: translateY(-5px) rotate(-3deg); } }
+.fxc b { color: #fff; font-size: 15.5px; }
+.fxc p { margin: 0; font-size: 12.5px; line-height: 1.4; color: #a9b6d3; }
+@media (prefers-reduced-motion: reduce) { .fxc img { animation: none; } }
