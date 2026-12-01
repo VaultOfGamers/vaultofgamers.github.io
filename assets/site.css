@@ -160,3 +160,5 @@ footer a { color: #c5cee0; margin-right: 16px; }
 .fxc b { color: #fff; font-size: 15.5px; }
 .fxc p { margin: 0; font-size: 12.5px; line-height: 1.4; color: #a9b6d3; }
 @media (prefers-reduced-motion: reduce) { .fxc img { animation: none; } }
+/* only MEGA CLEANUP is shown as « Bientôt disponible » now (the other paused games are hidden) */
+.held-row { grid-template-columns: minmax(0, 640px); justify-content: center; }
