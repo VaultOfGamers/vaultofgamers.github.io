@@ -164,3 +164,6 @@ footer a { color: #c5cee0; margin-right: 16px; }
 @media (prefers-reduced-motion: reduce) { .fxc img { animation: none; } }
 /* only MEGA CLEANUP is shown as « Bientôt disponible » now (the other paused games are hidden) */
 .held-row { grid-template-columns: minmax(0, 640px); justify-content: center; }
+/* the game's name over its trailer (owner's ask 2026-12-03) */
+.trailer-tag { position: absolute; right: 16px; top: 14px; padding: 8px 16px; border-radius: 999px; background: linear-gradient(180deg, #ffe082, #ffb025); color: #2a1600; font-weight: 800; font-size: 16px; letter-spacing: 0.5px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45); pointer-events: none; }
+.trailer-tag b { font-weight: 600; }
