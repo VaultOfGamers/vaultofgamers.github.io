@@ -161,9 +161,10 @@ footer a { color: #c5cee0; margin-right: 16px; }
 .fxc.malus .fxc-tag { color: #fff; }
 .fxc img { width: 92px; height: 92px; object-fit: contain; filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.5)); animation: fxcFloat 4.2s ease-in-out infinite; animation-delay: calc(var(--i) * -0.37s); }
 @keyframes fxcFloat { 50% { transform: translateY(-5px) rotate(-3deg); } }
+.fxe { height: 92px; display: grid; place-items: center; font-size: 62px; line-height: 1; filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.5)); animation: fxcFloat 4.2s ease-in-out infinite; animation-delay: calc(var(--i) * -0.37s); }
 .fxc b { color: #fff; font-size: 15.5px; }
 .fxc p { margin: 0; font-size: 12.5px; line-height: 1.4; color: #a9b6d3; }
-@media (prefers-reduced-motion: reduce) { .fxc img { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .fxc img, .fxe { animation: none; } }
 /* only MEGA CLEANUP is shown as « Bientôt disponible » now (the other paused games are hidden) */
 .held-row { grid-template-columns: minmax(0, 640px); justify-content: center; }
 /* the game's name over its trailer (owner's ask 2026-12-03) */
