@@ -66,6 +66,8 @@ h2 { font: 400 clamp(28px, 4vw, 40px)/1.15 'Russo One'; margin: 0 0 10px; }
 .glogo.santa span:last-child { background: none; color: #ff3b4e; text-shadow: 0 2px 0 #5a0612, 0 0 22px rgba(255, 59, 78, 0.45); }
 .glogo.brick span:first-child { color: #ff6a3a; text-shadow: 0 3px 0 #5a1a08, 0 0 28px rgba(255, 106, 58, 0.45); }
 .glogo.brick span:last-child { background: linear-gradient(180deg, #fff3a8, #ffd23f); -webkit-background-clip: text; background-clip: text; }
+.glogo.metres span:first-child { color: #ff9a2e; text-shadow: 0 3px 0 #5a2a05, 0 0 28px rgba(255, 138, 31, 0.5); }
+.glogo.metres span:last-child { background: linear-gradient(180deg, #d8fbff, #35c8d8); -webkit-background-clip: text; background-clip: text; }
 .glogo.domino span:first-child { color: #ffd83a; text-shadow: 0 3px 0 #6a4205, 0 0 28px rgba(255, 216, 58, 0.45); }
 .glogo.domino span:last-child { background: linear-gradient(180deg, #ff8fc4, #ff3b6a); -webkit-background-clip: text; background-clip: text; }
 .glogo span:first-child { display: block; font-size: 52px; color: #fff; text-shadow: 0 3px 0 #0b3a52, 0 0 28px rgba(46, 197, 214, 0.5); }
